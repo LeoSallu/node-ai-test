@@ -1,0 +1,19 @@
+{
+  "name": "ai-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.28",
+    "ai": "^5.0.88",
+    "dotenv": "^17.2.3",
+    "playwright": "^1.56.1"
+  }
+}
